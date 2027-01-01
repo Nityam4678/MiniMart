@@ -42,3 +42,6 @@ git clone https://github.com/username/MiniMart.git
 cd MiniMart
 npm install
 npm run dev
+
+Made by 
+Nityam Pal
